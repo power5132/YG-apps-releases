@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "3.4",
-  "apk": "https://github.com/power5132/YG-apps-releases/releases/download/screen-translator-v3.4/screen-translator-v3.4.apk",
-  "sha256": "1bb133750a25159ff375594bc33386c37271867997b5ea236727e5e94c654152",
-  "notes": "인터넷 자동 업데이트"
+  "versionCode": 17,
+  "versionName": "3.5",
+  "apk": "https://github.com/power5132/YG-apps-releases/releases/download/screen-translator-v3.5/screen-translator-v3.5.apk",
+  "sha256": "b86e0c789d7b3f7512aa3a2603caf0ee04a8eff476d702cd2bfbb904164fe383",
+  "notes": "발열 줄이기(자막 모드 캡처 절반 크기, 배경 움직임에 덜 반응, 매우 뜨거울 때만 늦춤)"
 }
