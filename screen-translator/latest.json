@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "3.8",
-  "apk": "https://github.com/power5132/YG-apps-releases/releases/download/screen-translator-v3.8/screen-translator-v3.8.apk",
-  "sha256": "f6f58b5eac2f48d705902ac0093bcd3b103e123666b3ebe8b72f1fec19b822fe",
-  "notes": "설정에 발열 진단 표시"
+  "versionCode": 21,
+  "versionName": "3.9",
+  "apk": "https://github.com/power5132/YG-apps-releases/releases/download/screen-translator-v3.9/screen-translator-v3.9.apk",
+  "sha256": "70e72b1e9af8c3fdf173f89a846e828d1bbb84af60516c2928b7c401991eb920",
+  "notes": "짧은 말은 AI 없이, 한 글자씩 나오는 대사는 한 번만 번역, 효과 없던 늦추기 제거"
 }
