@@ -5,6 +5,7 @@
 | 앱 | 폴더 | 최신 정보 |
 |---|---|---|
 | 화면 실시간 번역 (안드로이드) | [screen-translator](screen-translator) | [latest.json](screen-translator/latest.json) |
+| STP 뷰어 (Windows) | [stp-viewer](stp-viewer) | [latest.json](stp-viewer/latest.json) |
 
 - APK는 각 앱 폴더가 아니라 [Releases](../../releases)에 `앱이름-v버전` 태그로 올린다(저장소가 무거워지지 않게).
 - 앱은 자기 폴더의 `latest.json`을 보고 더 높은 `versionCode`가 있으면 `apk`를 받아 `sha256`을 확인한 뒤 설치한다.
