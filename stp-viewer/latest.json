@@ -1,10 +1,10 @@
 {
-  "version": "2.84",
-  "file": "stpviewer_2.84.pkg",
-  "size": 9236904,
-  "sha256": "29c561f5a47ae9f5c3487794b296f0f2c60c8403f404f51abfb904b748410874",
+  "version": "2.85",
+  "file": "stpviewer_2.85.pkg",
+  "size": 9245294,
+  "sha256": "9e4f0567e47e605fc9aad75147576deb062b005322e11225642ef4feca2b00e5",
   "date": "2026-12-30",
   "notes": [
-    "화면의 작은 부분을 다듬었습니다."
+    "CATProduct(CATIA 조립품)를 바로 엽니다. 연결된 CATPart 가 같은 폴더에 있어야 합니다."
   ]
 }
