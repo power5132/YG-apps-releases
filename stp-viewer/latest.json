@@ -1,10 +1,13 @@
 {
-  "version": "2.85",
-  "file": "stpviewer_2.85.pkg",
-  "size": 9245294,
-  "sha256": "9e4f0567e47e605fc9aad75147576deb062b005322e11225642ef4feca2b00e5",
+  "version": "2.90",
+  "file": "stpviewer_2.90.pkg",
+  "size": 9270645,
+  "sha256": "537cd400c42f76126dfc5a3f8acb4b51f8871057ba131d8c7ee244212fc99e6b",
   "date": "2026-12-30",
   "notes": [
-    "CATProduct(CATIA 조립품)를 바로 엽니다. 연결된 CATPart 가 같은 폴더에 있어야 합니다."
+    "CATDrawing(CATIA 도면)을 바로 엽니다. 치수와 중심선은 아직 나오지 않으며, 빠진 개수를 화면에 알려 줍니다.",
+    "도면을 DXF로 저장합니다.",
+    "도면을 열면 CAD 메뉴로 바뀌고, L, C, Z A 같은 CAD 명령으로 선과 원을 그립니다.",
+    "업데이트 내역의 버전 목록을 접고 펼칩니다."
   ]
 }
