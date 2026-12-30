@@ -1,10 +1,12 @@
 {
-  "version": "2.91",
-  "file": "stpviewer_2.91.pkg",
-  "size": 9274095,
-  "sha256": "7a0c9397e57ae1dbf337c6acec5fcdd54ee2995cfcf589b63cd3af3c8920f31f",
+  "version": "2.92",
+  "file": "stpviewer_2.92.pkg",
+  "size": 9278999,
+  "sha256": "ffbbd5dd3f645fbe9f7435bcd3400091d115cdce4b0a1a9cc733e47f8ae336a0",
   "date": "2026-12-30",
   "notes": [
-    "CATDrawing의 치수가 나옵니다(길이, 지름, 반지름). 각도 치수와 중심선은 아직 나오지 않습니다."
+    "CATDrawing을 더 많이 읽습니다. 최신 CATIA 도면의 선, 공차, 모따기, 중심선, 단면 기호, 표가 나옵니다.",
+    "CATDrawing의 뷰가 어긋난 자리에 놓이던 것을 고쳤습니다.",
+    "해칭, 풍선, 거칠기 기호는 아직 나오지 않습니다."
   ]
 }
