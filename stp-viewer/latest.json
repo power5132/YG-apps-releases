@@ -1,9 +1,9 @@
 {
-  "version": "2.93",
-  "file": "stpviewer_2.93.pkg",
-  "size": 9379622,
-  "sha256": "c9b405fc111498bac1560f25ea9d072083686cc4b82819c08349e1f4862fe365",
-  "date": "2026-12-30",
+  "version": "2.94",
+  "file": "stpviewer_2.94.pkg",
+  "size": 9381311,
+  "sha256": "d87d8e2d082dda4e761276c7a63190845b2660beaebcba36e687389e62191f84",
+  "date": "2026-12-31",
   "notes": [
     "CATDrawing을 더 많이 읽습니다. 최신 CATIA 도면의 선, 공차, 모따기, 중심선, 단면 기호, 표가 나옵니다.",
     "CATDrawing의 뷰가 어긋난 자리에 놓이던 것을 고쳤습니다.",
